@@ -4,10 +4,18 @@
     <meta charset='utf-8'>
     <meta http-equiv='X-UA-Compatible' content='IE=edge'>
     <title>Christmas Adventure</title>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <meta name='viewport' content='width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no'>
+    <style>
+        /* Sin margen por defecto y fondo azul noche para el espacio que sobra alrededor del juego */
+        html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0b1a2e; overflow: hidden; }
+        /* El contenedor de Phaser ocupa todo el ancho y alto disponibles */
+        #game { width: 100%; height: 100%; height: 100dvh; }
+        canvas { touch-action: none; }
+    </style>
 </head>
 <body>
-    <script src="//cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.js"></script>
+    <div id="game"></div>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.70.0/dist/phaser.min.js"></script>
     <script type="module" src='./src/main.js'></script>
 </body>
 </html>
