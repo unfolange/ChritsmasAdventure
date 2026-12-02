@@ -1,11 +1,11 @@
 {
-  "homepage": "http://unfolange.github.io/christmasadventure",
+  "homepage": "https://unfolange.github.io/ChritsmasAdventure",
   "name": "chritsmasadventure1",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
   "scripts": {
-    "predeploy": "npm install",
+    "predeploy": "node -e \"const fs=require('fs');fs.rmSync('build',{recursive:true,force:true});for(const p of ['index.html','src','assets','sounds'])fs.cpSync(p,'build/'+p,{recursive:true})\"",
     "deploy": "gh-pages -d build",
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "web-dev-server --node-resolve --watch --open"

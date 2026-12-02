@@ -1,4 +1,4 @@
-import { gameScene } from './gameScene';
+import { gameScene } from './gameScene.js';
 
 export class gameOver extends Phaser.Scene {
     constructor() {

@@ -1,6 +1,6 @@
-import MenuScene from './menuScene';
-import gameSceneame from './gameScene';
-import gameOver from './gameOver';
+import MenuScene from './menuScene.js';
+import gameSceneame from './gameScene.js';
+import gameOver from './gameOver.js';
 
 var config = {
     type: Phaser.AUTO,

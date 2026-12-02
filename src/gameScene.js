@@ -184,7 +184,7 @@ export class gameScene extends Phaser.Scene{
             bomb.setBounce(1);
             bomb.setCollideWorldBounds(true);
             bomb.setVelocity(Phaser.Math.Between(-200, 200), 20);
-            bomb.allowGravity = false;
+            bomb.body.allowGravity = false;
     
         }
     }
